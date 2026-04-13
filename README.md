@@ -19,13 +19,10 @@ Or
 ffcuesplit sample.flac
 ```
 
-More information is available on my [web-site](https://avm4.ru/xixiLkLT) or
-with the key --help in terminal.
+More information is available with the key --help in terminal.
 
 ```
 ffcuesplit --help
 ```
 
-This code is free, you can use ffcuesplit in accordance with GNU GPLv3. Be
-aware, some [donation](https://yoomoney.ru/to/410015590807463) would be
-excellent.
+This code is free, you can use ffcuesplit in accordance with GNU GPLv3.
